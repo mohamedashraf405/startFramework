@@ -1,0 +1,23 @@
+.nav-bg{
+    background-color: #2C3E50;
+}
+.navbar[_ngcontent-ng-c2259702378] {
+
+    --bs-navbar-color: rgb(255 255 255);
+    --bs-navbar-hover-color: rgb(255 255 255);
+    --bs-navbar-disabled-color: rgb(255 255 255);
+    --bs-navbar-active-color: rgb(255 255 255);
+ 
+    --bs-navbar-brand-color: rgb(255 255 255);
+    --bs-navbar-brand-hover-color: rgb(255 255 255);
+   
+}
+.navbar-expand-lg .navbar-collapse {
+    justify-content: end;
+}
+.active-link{
+    background-color: #1ABC9C;
+    border-radius:12px;
+    width: fit-content;
+    padding: 5px;
+}

@@ -1,0 +1,29 @@
+<div class="portfolio d-flex justify-content-center align-items-start p-4">
+         <div class="main text-center  mx-auto ">
+    <h2 class="text-uppercase fw-bold fs-1 ">portfolio component</h2>
+    <span class="line mb-5 "><i class="fa-solid fa-star"></i></span>
+       <div class="container mt-4">
+  <div class="row g-5">
+      @for (x of images ;track $index){
+     <div class="col-md-4 ">
+       <div class="img position-relative">
+         <img [src]="x" alt="" class="w-100 rounded " (click)="getSrc(x)">
+        <div class="layer rounded fs-1  "></div>
+        <i class="fa-solid fa-plus fa-2xl text-white  position-absolute top-0 bottom-0 start-0 end-0 d-flex mx-auto  align-self-center" ></i>
+       </div>
+     </div>
+    }
+    
+  </div>
+   </div>
+   
+ </div>
+</div>
+
+  <div class="light-container position-fixed   vh-100 top-0 bottom-0 start-0 end-0 "  [class.d-none]="!lightbBox"
+  (click)="lightContainer()">
+        <div class="box position-absolute   bg-danger top-0 bottom-0  start-0 end-0 d-flex align-self-center mx-auto">
+            <img [src]="selectedImgSrc" alt="" class="w-100">
+        </div>
+    </div>
+
